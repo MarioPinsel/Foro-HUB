@@ -2,6 +2,7 @@ package forohub.pollo.controller;
 
 import forohub.pollo.domain.topico.DatosListarTopico;
 import forohub.pollo.domain.topico.TopicoRepository;
+import io.swagger.v3.oas.annotations.security.SecurityRequirement;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -12,6 +13,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping
+@SecurityRequirement(name = "bearer-key")
 public class MostrarTopicoController {
 
     @Autowired
